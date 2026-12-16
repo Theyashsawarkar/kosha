@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "अपूर्वः कोऽपि कोशोऽयं विद्यते तव भारति ।\nव्ययतो वृद्धिमायाति क्षयमायाति सञ्चयात् ॥"
 shloka_meaning = "O Bhāratī, your treasury is like no other: it grows when spent and shrinks when hoarded."
 shloka_source = "Subhāṣita"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Every tool, one command."
+more = "Vayu's tools each live in their own repository. kosha keeps track of them: it installs a tool's newest release with what it depends on, shows what's new before you update, and lets you pin a version or work on a tool from your own checkout."
+
+[[ideas]]
+title = "One list of everything"
+text = "Every package, the version you have and the newest one."
+icon = "eye"
+
+[[ideas]]
+title = "See what's new first"
+text = "Each tool's new release and its changelog, before anything changes."
+icon = "live"
+
+[[ideas]]
+title = "Safe with your work"
+text = "A checkout with local changes is never updated or removed without `--force`."
+icon = "shield"
