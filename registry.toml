@@ -110,6 +110,15 @@ kind = "vyom-tool"
 description = "Battery: charge, time left, health, power profile"
 requires = ["vyom"]
 
+[packages.dhanvantari]
+repo = "Theyashsawarkar/dhanvantari"
+kind = "vyom-tool"
+description = "Health tracker: crash loops, new errors in any tool's log, disk, Docker, caches, idle memory; fixes you approve"
+requires = ["vyom", "dvarapala"]
+commands = ["journalctl", "notify-send"]
+arch = ["systemd", "libnotify"]
+post = "bin/dhanvantari install"
+
 [packages.vishram]
 repo = "Theyashsawarkar/vishram"
 kind = "vyom-tool"

@@ -4,6 +4,7 @@ Newest first. Releases are tags (`vX.Y.Z`) with `VERSION` in `kosha/__init__.py`
 
 ## Unreleased
 
+- The registry has **dhanvantari** (धन्वन्तरि), the desktop's health tracker: it follows the journal for crash loops, failed units and new errors in any tool's log, sweeps disk, Docker, caches and idle memory, and proposes fixes you approve in dvarapala. `kosha install dhanvantari` (its post-install writes and enables the watcher and the sweep timer).
 - Website: pranali joins the family list in the footer; the site builder passes ruff.
 - The registry has **pranali** (प्रणाली), the one stdio pipe from every AI agent to a tool's daemon: `kosha install pranali`.
 - narada, darshan and sutradhar require pranali (installed with them), the pipe their `mcp` commands now hand agents to, and their install and update set up the sockets systemd holds for it: darshan runs `darshan service install` (darshan-mcp.socket, the server restarted on an update) where there's a systemd user session; narada runs `narada service install` (narada.service and narada-mcp.socket, the daemon restarted) on an update when its service is already installed, and a new install still leaves that to you after signing in; sutradhar's `bin/sutradhar install` writes sutradhar.socket and sutradhar-mcp.socket. narada builds with `make build`, and sutradhar needs Rust for its native-messaging host.
