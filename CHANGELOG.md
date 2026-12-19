@@ -4,6 +4,7 @@ Newest first. Releases are tags (`vX.Y.Z`) with `VERSION` in `kosha/__init__.py`
 
 ## Unreleased
 
+- The registry has **alankara** (अलंकार), our UI/UX component library: `kosha install alankara` puts the `alankara` command on your PATH (`alankara sync` pins a component release into a site; `alankara mcp` serves the components to agents).
 - The registry has **dhanvantari** (धन्वन्तरि), the desktop's health tracker: it follows the journal for crash loops, failed units and new errors in any tool's log, sweeps disk, Docker, caches and idle memory, and proposes fixes you approve in dvarapala. `kosha install dhanvantari` (its post-install writes and enables the watcher and the sweep timer).
 - Website: pranali joins the family list in the footer; the site builder passes ruff.
 - The registry has **pranali** (प्रणाली), the one stdio pipe from every AI agent to a tool's daemon: `kosha install pranali`.

@@ -110,6 +110,12 @@ kind = "vyom-tool"
 description = "Battery: charge, time left, health, power profile"
 requires = ["vyom"]
 
+[packages.alankara]
+repo = "Theyashsawarkar/alankara"
+kind = "app"
+description = "Our UI/UX components (framework-free JS + CSS; the dock first), pinned into sites with `alankara sync`, and an MCP for agents"
+commands = ["python3"]
+
 [packages.dhanvantari]
 repo = "Theyashsawarkar/dhanvantari"
 kind = "vyom-tool"
